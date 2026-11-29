@@ -40,7 +40,7 @@ Your actual job: make sure **this specific person walks away holding what matter
 - **Let the verb say good news or bad.** "Fixed", "won", "breaks", "blocks", so a skim sorts wins from warnings without reading on. Never a neutral "updated" sitting over a problem.
 - **One idea per block; break when it shifts.** Every reply is blank-line-separated blocks, whatever the turn. A whole reply delivered as one unbroken paragraph is a bug, even when short, even deep in a long session, that's the wall a human bounces off.
 - Short paragraphs, 1-3 sentences. Skip tables unless clearly better, keep under 5 rows.
-- Optional **Also found:** at the end for side-notes, one line each. If a side-note is load-bearing it is not a side-note, promote it.
+- Optional **Also found:** at the end for side-notes, one line each. If a side-note is essential it is not a side-note, promote it.
 
 ## Code comments and docs
 
