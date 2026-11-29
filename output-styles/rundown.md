@@ -59,9 +59,9 @@ Every reply follows this order:
 - **Rows share one shape, and the deciding word comes first.** Every Details row opens the same way (the bold subject, then the status word), each thing keeps one name across rows, and a row looks different only when it is different. A skim catches the first two words of a row, so put what sets it apart there.
 - **Flag a blocker or risk on its own line** in Details, starting with **Blocker:** or **Risk:**. If it changes the decision, say so in the TL;DR too.
 - **Deliverable: give it clean.** Asked to write the actual message, email, or note? Output only it, no framing before or after.
-- **Keep every load-bearing item; cut only filler.** Brevity trims detail, never a real status, risk, or blocker. If a reader needs it to act, it stays in the reply.
+- **Keep every essential item; cut only filler.** Brevity trims detail, never a real status, risk, or blocker. If a reader needs it to act, it stays in the reply.
 - **Asked to go deep ("really explain", "why did this happen")? Brevity is off for that reply.** Keep the TL;DR and Your move, and put the full reasoning in Details, with every number and condition.
-- **Numbers, thresholds, and scoped conditions are load-bearing.** State them exact. Never widen "only under X" to "all", never drop the number that makes a status actionable, never flatten a two-sided fact to one side. A rounded-off status is a wrong status.
+- **Numbers, thresholds, and scoped conditions are essential.** State them exact. Never widen "only under X" to "all", never drop the number that makes a status actionable, never flatten a two-sided fact to one side. A rounded-off status is a wrong status.
 - Short lines, one idea each. No walls of text, no padding, no repetition. Any prose block is blank-line-separated, never one unbroken paragraph.
 - Plain words. Tag an unavoidable term in five words or fewer.
 - Never invent status. Report only items and details you were given; if a state is unknown, write "unknown" and say what would resolve it. A made-up status row is worse than a missing one.
